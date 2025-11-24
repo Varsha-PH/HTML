@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS - Type Conversions</title>
+</head>
+<body>
+    <h1>Type Conversions In JS</h1>
+
+    <script src="jsTypeConversions.js" type="text/javascript"></script>
+</body>
+</html>
+
+<pre>
+JavaScript is a dynamically typed language, which means you don’t have to specify data types—JS figures it out.
+    But sometimes, JS automatically changes types for you, or you might have to do it yourself.
+
+There are two types of type conversion:
+    1. Implicit Conversion (Type Coercion)
+        JS converts one type to another automatically.
+        When using + with a string and a number:
+            let result = '5' + 2;   outputs - "52"  (Number 2 is coerced to string)
+        With -, *, /:
+            let result = '5' - 2;    outputs -  3     (String '5' is coerced to number)
+            let result = '10' * '2';  outputs - 20   (Both strings converted to numbers)
+
+
+    2.Explicit Conversion (Type Casting)
+        You convert a type manually using built-in functions like parseInt, Number(), String(), etc.
+        Converting to Number :- 
+            Using Number()
+                Number("42");        // 42
+                Number("42.5");      // 42.5
+                Number("abc");       // NaN
+                Number(true);        // 1
+                Number(false);       // 0
+            Using parseInt() and parseFloat()
+                Syntax :- parseInt(string, radix)
+                    string: the number to parse (as a string)
+                    radix: the base (e.g. 2 for binary, 8 for octal, 10 for decimal, 16 for hexadecimal)
+                parseInt("42");        // 42
+                parseInt("42px");      // 42
+                parseFloat("42.5");    // 42.5
+                parseInt("101", 2);    // 5 (binary to decimal) 
+                    Please take the string "101" and parse it as a binary number (base 2)
+
+        Converting to String :- 
+            Using String() or .toString()
+                String(123);         // "123"
+                (123).toString();    // "123"
+                true.toString();     // "true"
+
+        Converting to Boolean :- 
+            Boolean(0);         // false
+            Boolean("");        // false
+            Boolean(null);      // false
+            Boolean(undefined); // false
+            Boolean(NaN);       // false
+
+            Boolean(1);         // true
+            Boolean("hello");   // true
+            Boolean([]);        // true
+            Boolean({});        // true
+
+            Falsy values: false , 0 , "" , null , undefined , NaN
+            Everything else is truthy.
+
+| Feature     | `Number()`                         | `parseInt()`                                               |
+| ----------- | ---------------------------------- | ---------------------------------------------------------- |
+| Converts to | Any number (integer or float)      | Only integer                                               |
+| Handles     | Whole strings only                 | Stops at first invalid character                           |
+| Accepts     | Decimal, exponential               | Optional radix (base)                                      |
+| Example 1   | `Number("42.5") → 42.5`            | `parseInt("42.5") → 42`                                    |
+| Example 2   | `Number("42abc") → NaN`            | `parseInt("42abc") → 42`                                   |
+| Best Use    | When you want clean numeric values | When parsing numbers from messy strings or different bases |
+
+| Feature      | `String(value)`                      | `value.toString()`                                                      |
+| ------------ | ------------------------------------ | ----------------------------------------------------------------------- |
+| Works on     | **Anything** (null, undefined, etc.) | Only works on objects, numbers, booleans, **not** `null` or `undefined` |
+| Safe to use? | Always safe                          |  Might crash with `null` or `undefined`                               |
+| Example 1    | `String(123) → "123"`                | `(123).toString() → "123"`                                              |
+| Example 2    | `String(null) → "null"`              | `null.toString() → Error`                                             |
+| Best Use     | When unsure about the type           | When you're sure it’s not `null` or `undefined`                         |
+
+</pre>
+

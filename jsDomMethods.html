@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS - DOM</title>
+</head>
+<body>
+    <h1 id = "heading" class="odd"> DOM in JS </h1>
+    <h2 id ="h"> Sample Heading </h2>
+    <h3 class="odd"> Sample Heading </h3>
+    <p> Para-1 </p>
+    <p> Para-2 </p>
+    <p> Para-3 </p>
+    <p> Para-4 </p>
+    <p class="p"> Para-5 </p>
+    <p class="p"> Para-6 </p>
+    <p id="p"> Para-7 </p>
+    <button onclick="change()"> Click for change </button>
+
+    <br><br>
+
+    <label> Enter your name: </label>
+    <input type="text" name="username" placeholder="First name">
+    <input type="text" name="username" placeholder="Last name">
+    <button onclick = "showName()"> Click Me </button>
+    <p id="Name"></p>
+
+    <script src="/js/jsDomMethods.js" type="text/JavaScript"></script>
+</body>
+</html>
+
+<hr>
+<pre>
+<img src = "/html/media/dom.jpg" alt="DOM Intro" width="800px" height = "400px">
+DOM is the structured representation of the webpage
+<b>DOM is a representation of the HTML document in a form of objects using a model that is DOM Tree which is understood by JavaScript </b>
+(To understand:- DOM helps JavaScript file to understand HTML file)
+In DOM -(D in DOM) HTML document , it reads everything in HTML document and 
+    (O in DOM) convert every HTML tag into objects  (In JS everything is considered as objects) 
+    (M in DOM) and representation of this is called Model , DOM Tree
+The content inside the tags are called as Title node (or) Content nodes
+DOCTYPE html and html tags are called as Root nodes
+head , title , body , h1 , p all this are called as Element nodes
+Any node which has attribute is called Attribute nodes
+
+To target a particlar element in HTML document , we have 6 main methods in DOM
+    1) querySelctor :-  Will return single element - the first occurance of the element with that tag or class name and element with the id
+    2) querySelectorAll :- Will return Node List , best for selecting multiple elment with same class name , tag name or attrubute
+        Node list is something that has parent and child relationship
+    3) getElementById :-  (Element will return single element)
+    4) getElementsByClassName :- Will return HTML Collection List
+    5) getElementsByTagName :- (Elements will return multiple elements) Will return HTML Collection List because it will return multiple element
+        List is a dynamic array
+    6) getElementsByName :- Will return Node List
+The priority of this methods when multiple methods are used for same element  none of them have priotity ,  
+but  the method which is written first is executed first.
+
+- getElementsByTagName
+document.getElementsByTagName('p');
+in document.getElementsByTagName('p');  document - indicates html document (go inside html document) 
+    . - in the document 
+    getElementsByTagName - get elements with the tag name 
+    ('p') - p (paragraph tag)
+document.getElementsByTagName('p')[0].style.color="red";
+    [0] - we access the paragraph at 0th position(1st paragraph) as getElementsByTagName - will retuen a html collection list
+    style.color="red" - style it by giving color as red
+
+To get all the para to have backgrond cyan
+document.getElementsByTagName('p');  - this will have all the 4 paragraph
+const para = document.getElementsByTagName('p'); all this 4 paragraph will be stored in para
+for(let i =0; i < para.length; i++) { - this will iterate to the list from 1st (0th position) to 4th (3rd position) item
+    para[i].style.backgroundColor = "cyan"; - for all the para it will set background color to cyan
+    para[i].style.fontSize = "30px"; - and all the para will have font size 30px
+}
+
+- getElementById
+to target the heading 
+this will chage the heading from DOM in JS to DOM(Document Object Model) in JS
+document.getElementById("heading").textContent = " DOM(Document Object Model) in JS ";
+document.getElementById("heading") - target the element which has id heading
+.textContent - this will access the text in the tag with id heading
+= " DOM(Document Object Model) in JS " - this wll change the accessed content to DOM(Document Object Model) in JS
+
+To make the sample heading italic
+document.getElementById("h").innerHTML - the innerHTML allowes us to write html tags along with contents
+
+
+- getElementsByClassName
+const oddHeads = document.getElementsByClassName("odd");
+for(let i = 0; i < oddHeads.length; i++) {
+    oddHeads[i].style.backgroundColor = "orange";
+    oddHeads[i].style.fontWeight = "bold";
+    }
+
+
+- getElementsByName
+function showName() {
+const user = document.getElementsByName('username'); - 2 input fields (placeholders -> firstname , last name) will be in user variable
+document.getElementById('Name').innerText = user[0].value; - in user[0].value  - user[0] will taget the first item(0th position) in user , .value will give the value of the 0th box (1st item) 
+}
+
+
+- querySelector
+document.querySelector('p').style.backgroundColor = "pink"; - first p tag in html document
+document.querySelector('.p').style.backgroundColor = "lightblue"; - first tag  with class name p in html document
+document.querySelector('#p').style.backgroundColor = "lightblue"; - tag  with id name p in html document
+
+
+- querySelectorAll
+const oddElements = document.querySelectorAll('.odd'); - tragets all the elements with class name odd and  store it in oddElements
+oddElements.forEach(element => {  - in oddElements for every element (arrow function)
+    element.style.backgroundColor = "lavender"; - for every element it will apply background color
+});
+
+</pre>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists</title>
+</head>
+<body>
+    <p>Ordered list - numbered</p>
+    <ol>
+        <li>list-item 1 </li>
+        <li>list-item 2</li>
+        <li>list-item 3</li>
+    </ol>
+    
+    <pre>       ------------------------------------------------------------------------------------------------</pre>
+    <pre>To change the type of markers we use &ltol&gt type="a" &lt/ol&gt</pre>
+    <ol type="a">
+        <li>list-item 1 </li>
+        <li>list-item 2</li>
+        <li>list-item 3</li>
+    </ol>
+
+    <pre>       ------------------------------------------------------------------------------------------------</pre>
+    <pre>what if marker type is romman and should start from 10 roman , we use &ltol&gt type="I" start="10" &lt/ol&gt
+start atribute will only accepts the numbers
+    </pre>
+    <ol type="I" start="10">
+        <li>list-item 1 </li>
+        <li>list-item 2</li>
+        <li>list-item 3</li>
+    </ol>
+
+    <pre>       ------------------------------------------------------------------------------------------------</pre>
+    <pre>what if marker type is alphabet and should start from a particular alphabet (assume g), we use &ltol&gt type="a" start="7" &lt/ol&gt
+here 7 is the number asscoiated to the alphabet g 
+    </pre>
+    <ol type="a" start="7">
+        <li>list-item 1 </li>
+        <li>list-item 2</li>
+        <li>list-item 3</li>
+    </ol>
+
+    <pre>           -----------------------------------------
+&ltol&gt type="a" start="26" &lt/ol&gt
+    </pre>
+    <ol type="a" start="26">
+        <li>list-item 1 </li>
+        <li>list-item 2</li>
+        <li>list-item 3</li>
+    </ol>
+
+    <pre>           ----------------------------------------
+&ltol&gt type="a" start="52" &lt/ol&gt
+    </pre>
+
+    <ol type="a" start="52">
+        <li>list-item 1 </li>
+        <li>list-item 2</li>
+        <li>list-item 3</li>
+    </ol>
+<hr>
+    <p>Unordered list - bullets</p>
+    <ul>
+        <li>list-item 1 </li>
+        <li>list-item 2</li>
+        <li>list-item 3</li>
+    </ul>
+
+    <pre>       ------------------------------------------------------------------------------------------------</pre>
+    <pre>To change the type of markers we use &ltul&gt type="square" &lt/ul&gt
+by default the marker type od unordered list is disc
+    </pre>
+    <ul type="square">
+        <li>list-item 1 </li>
+        <li>list-item 2</li>
+        <li>list-item 3</li>
+    </ul>
+
+    <pre>       ------------------------------------------------------------------------------------------------</pre>
+    <pre> &ltul&gt type="circle" &lt/ul&gt here we get hallow circles
+    </pre>
+    <ul type="circle">
+        <li>list-item 1 </li>
+        <li>list-item 2</li>
+        <li>list-item 3</li>
+    </ul>
+<hr>
+    <p>Defination list- items is displayed as pair of term and description</p>
+    <dl>
+        <dt>term-1</dt>
+        <dd>description of term 1</dd>
+        <dt>term-2</dt>
+        <dd>description of term 2</dd>
+        <dt>term-3</dt>
+        <dd>description of term 2</dd>
+    </dl>
+<hr>
+    <p>Nested list - a list inside another list</p>
+    <ul>
+        <li>list-item 1 </li>
+        <li>list-item 2
+            <ul>
+                <li>list-item 2-1</li>
+                <li>list-item 2-2</li>
+            </ul>
+        </li>
+        <li>list-item 3</li>
+    </ul>
+
+    <ol>
+        <li>list-item 1 </li>
+        <li>list-item 2
+            <ul>
+                <li>list-item 2-1</li>
+                <li>list-item 2-2</li>
+            </ul>
+        </li>
+        <li>list-item 3</li>
+    </ol>
+<hr>
+<pre>
+in &ltol&gt
+        &lli&gt list-item 1 &lt/li&gt
+    &lt/ol&gt
+    ol means ordered list and li means list items
+    by default the markers in ordered list is 1 , 2, 3
+    <br>
+    &ltul&gt
+        &ltli&gt list-item 1 &lt/li&gt
+    &lt/ul&gt
+    ul means ordered list and li means list items
+    by default the markers in un-ordered list is bullets
+    <br>
+    &ltdl&gt
+        &ltdt&gt term-1 &lt/dt&gt
+        &ltdd&gt description of term 1 &lt/dd&gt
+    &lt/dl&gt
+    dl means difination list , dt means defination term and dd means defination description
+</pre>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position property</title>
+    <link rel="stylesheet" href="../css/cssPosition.css"
+</head>
+<body>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eos sapiente doloremque doloribus 
+        aspernatur odio! Repudiandae tenetur molestiae quibusdam tempora? Necessitatibus earum, voluptates assumenda delectus asperiores blanditiis tenetur sunt dignissimos iure?</p>
+    <br>
+
+    <p>Static</p>
+    <div class="Static">
+    </div>
+
+    <br>
+
+    <p>Absolute</p>
+    <div class="Absolute">
+    </div>
+
+    <div class="p-Absolute">
+        <div class="c-Absolute">
+
+        </div>
+    </div>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <p>Relative</p>
+    <div class="Relative">
+    </div>
+
+    <div class="p-Relative">
+        <div class="c-Relative">
+
+        </div>
+    </div>
+
+    <br>
+
+    <div class="heading"> 
+        <p>Fixed</p>
+            <div class="Fixed">
+                <p>This is fixed Chat Bot</p>
+        </div> 
+    </div>
+
+    <br>
+
+    <p>Sticky</p>
+    <div class="Sticky">
+        <p>Nav bar</p>
+    </div>
+
+    <br>
+
+    <pre> Position property - static , relative , absolute , fixed and sticky
+By default the position property if not mentioned it is static
+    Static:- make the position of the object fixed , static means does not move
+        position: static;
+        left: 200px; 
+
+    absolute:- will allow moving of the object
+                this can be applied on both parent and child objects
+        left: 200px;   this moves the object 200px from left
+        top: 200px; this moves the object 200px from top
+
+    relative:- will adjust object of child with respective to parent
+
+        When parent element and child elements are there  , we have to mention the parent or else child consider body as parent (css position property)
+        in order to inform that the c-Relative parent is p-Relative we should also mention the position property for p-Relative
+            (we can use position: absolute also but its always good to use position: relative)
+        to mention any element as parent , we mention in that as position: relative;
+
+    fixed:- this makes the element fixed at a particular position even when the page is scrolled
+
+    skicky:- it will also move with screen untill particular position then it will not move
+
+    z-index is used to position the overlapped elements
+    </pre>
+    </body>
+</html>

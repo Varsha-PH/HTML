@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS - HOF </title>
+</head>
+<body>
+    <h1>Higher order function (HOF) and Closures in JS</h1>
+    <p> Check Console for output</p>
+    <script src="/js/jsHOF.js" type="text/javascript"></script>
+</body>
+</html>
+
+<pre>
+    <hr>
+HOF - High ordered function is the function which accepts another function as arguments or return a function as output or both
+Callback function - Callback function is the function that is passed to the High order function 
+
+By default map(), filter() and reduce() are considered as high order function because it accepts arrow function as default parameter
+
+High ordered function - returns a function as result
+function x() {
+    var a = 10;
+    return function y() {
+        document.writeln(a);
+    }
+}
+document.writeln(x());
+When ever a function is retured to another function , the whole function body is retured
+
+Closure :- closure is a function which remember the lexical scope values (parent scope)

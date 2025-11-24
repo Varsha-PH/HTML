@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <h1> Integration of JS into HTML in external way</h1>
+    <button onclick="showMessage()">Click Me</button>
+
+    <!-- This can be written inside head or inside body -->
+    <script src="../JS/jsIntegration(external).js" type="text/JavaScript"> </script>
+</body>
+</html>
+
+    <pre>
+in document.writeln , we can write simple messages , html tags and even mathamtical operation
+    document.writeln("Hello, World!");
+    document.writeln("&ltbr&gt");
+    document.writeln("Hello, JavaScript");
+    document.writeln("&ltbr&gt");
+    document.writeln("&lth1&gtJavaScript&lt/h1&gt");
+    document.writeln("2+2= "); 
+    document.writeln(2+2); -  this will add 2+2 and gives result 4
+    document.writeln("&ltbr&gt");
+    document.writeln("2"+2); -  this will conside "2" as a string and + as concation operator and concat with 2 and result in 22
+    document.writeln("&ltbr&gt");
+    document.writeln("2" + 4 + 6); - this outputs 246 , it concats string + number = string ("2"+4="24"), again string + number = string ("24" + 6 = "246")
+    document.writeln("&ltbr&gt");
+    document.writeln(2 + 4 + "6"); - this output 66 , number + number = number (2 + 4 = 6) , number + string = string (6 + "6" = 66)
+    document.writeln("&ltbr&gt");
+    document.writeln("6" - 4); - this opuputs 2 , only + is considered as concatination
+
+    console.log("Output in console");
+the difference between document.writeln and console.log is , when ever we want to display something to the user we use document.writeln , 
+    if the message should not be seen by users , it should only seen by developers then we use console.log this is for developers reference
+    </pre>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-Integration</title>
+    <!-- Internal JS in head -->
+    <script>
+        document.write("<p>Hello, World!</p>");
+        document.write("<p>First version of JS:- ES01 in year 1995</p>");
+        document.write("<p>Long term  support (LTS) version of JS:- ECMAScript ES06</p>");
+        document.write("<p>Latest version of JS:- ECMAScript 2025 (ES16)</p>");
+    </script>
+</head>
+<body>
+    <h1>JS-Integration</h1>
+    <button onclick="showMessage()">Click Me</button>
+    <!-- Internal JS in body -->
+    <script>
+        document.write("Hello, JavaScript!");
+        console.log("Hello , Message in console");
+
+        function showMessage() {
+            alert("You clicked on Click Me button");
+        }
+    </script>
+    
+</body>
+</html>
+    <!-- Internal JS outside html -->
+<script>
+        document.writeln("Hello!");
+        document.writeln("Helloooo!");
+</script>
+
+
+    <pre>Java Scrip integration can be done in 2 ways - Internal (can we written in  head section or body section with help of script tag) and external (creting a file with extension .js)
+        Writting internal js inside the body just before closing the body tag is best , in internal js
+        &ltscript&gt
+        document.writeln("Hello, World!");
+        console.log("Hello , Message in console");
+        &lt/script&gt
+        here, document.writeln or document.write is used to display anything in the browser
+            console.log displays the output in the console
+use only anyone in internal js , like inside head or body or outside html tag
+    </pre>

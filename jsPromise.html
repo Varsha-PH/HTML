@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS - Promise</title>
+</head>
+<body>
+    <h1>Promise in JS</h1>
+
+    <script src="/js/jsPromise.js" type="text/javascript"></script>
+</body>
+</html>
+<pre>
+Promise :- The intial state of promise when its created is Pending state
+Every Promise can be  resolve (resolved) or reject (rejected)
+Promise - resolve 
+    as soon as promise is reloved it connects to .then
+    Promise is resolved using .then
+Promise - reject 
+    Promise is rejected using try - catch block
+
+new Promise ((resolve , resolve) =>  {})
+    new is used to create a object of promise 
+    promise will accept arrow function 
+    Every promise is resolve and resolve
+
+p = new Promise ((resolve , reject) => {
+    var app = "BM";
+    if(app === "BMS") {
+        resolve("1. Open BMS"); // if promise is resolved then resolve it using resolve()
+    }
+    else {
+        reject("Please install BMS"); // if promise is rejected then reject it using reject()
+    }
+})
+What ever the promise is created , promise object is throwed and stored in p 
+What ever the promise is resolved , new promise is created
+
+Each "Then" recieve the result from pervious one
+Promise is not used because for each and every step a new Promise is created
+
+
+Drawback :- Promise chaning
+for each resolved prommises and new promise object is created
+
+Due to this we have concept called async / await
+</pre>

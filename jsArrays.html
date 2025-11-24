@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS - Arrays</title>
+</head>
+<body>
+    <h1> Arrays in JS </h1>
+    <p> Output in Console </p>
+
+    <script src="/js/jsArrays.js" type="text/JavaScript"></script>
+</body>
+</html>
+
+
+<hr>
+
+<pre>Arrays :- Array is the collect of values
+    1)Array can be created in two ways:- 
+        i) Using square brackets []
+            let colors = ["Green" , "Blue" , "Red"];
+            document.writeln(colors); - printing the whole array ,
+                Output :- Green,Blue,Red
+            console.log(colors); 
+                Output:- [ 'Green', 'Blue', 'Red' ] 
+
+            to access the particular elements in an array , we can use index
+            document.writeln(colors[1]); - outputs blue
+            document.writeln(colors[3]); // undefined
+
+        ii) Using Array Constructor :- new keywork
+            let odd = new Array (3, 5, 7, 9);
+            document.writeln(odd);
+            document.writeln(odd[3]);
+
+        In JavaScript Array can contain hetrogenous data , because javascript is dynamically typed programming language
+            let different = [2, "Varsha" , 45.8 , true , "c" , null , [6,9] , {course : 'Frontend'}];
+
+    2) Array Operations
+        i) Adding - add the elements to an array
+                push - add the elements at the end of array
+                    colors.push('black');
+                unshift - add the elements at the start of array
+                    colors.unshift('white');
+
+        ii) Removing - Remove the elements from an array
+                pop - Remove the elements from end of array
+                shift - Remove the elements from the begining of array
+                
+        iii) Accessing and Modifying
+            Accessing
+                using index 
+            Modifying
+                splice - allows adding , removing and replacing elements of array
+                    this deletes the elemnts in between
+                    Synatx - syntax ArrayName.splice(startIndex, deleteCount, item1 , item2 , item3);
+                        item1 , item2 , item3 are called item values
+                    odd.splice(1, 3); - this delete the number at 1st position and next 2 digits(2nd and 3rd position)
+
+                slice - creates shallow copy (new copy )of portion of the array without modifying the original array
+                        only slice will create a new array
+                    the original arrays is not affected , it will always create a new array
+                    will work only till n-1
+                    const newArr = odd.slice(0, 3); - this will extract from index 0 to index 3 (index 3 is excluded , only till index 2)
+                                                    index0 , index1 ,index2 
+                                                    and now  the sliced array is now stored in newArr
+    3) Array searching and sorting
+        i) Searching - finds the element is present and its index   
+            indexOf - returns the index of the first occurance of the values , if the value is not present it gives -1
+            includes - return a boolean value , if a value is present it gives true else false
+
+        ii) Sorting - 
+            sort - arrange the elements in the order
+            reverse - reverses the array
+    
+    3) Iteration 
+        i) forEach - this is used to traverse the array , it is only used for Arrays
+        High Order Functions
+        ii) map - Map does not change the existing array creates a new array by applying a function to each element of the array
+        iii) filter - Creates a new array , by checking and filtering a elements and puts in new array
+                    Filter stores the elment in a new array of if the element passes the test
+        iv) reduce - Reduces the complete array into single element 
+    
+    4) Array construction
+        i)  concat - does concatination of two arrays
+        ii) join - combines two strings 
+    
+    5) Array destructor
+</pre>

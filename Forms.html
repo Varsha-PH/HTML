@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h3>CAPTCHA FORM</h3>
+
+    <pre>1.If label tag and input tag should be linked we use "for" attribute in label tag and "id" attribute in input tag
+the for attribute in label tag should be same as id attribute in input tag
+2.The name attribute in input tag is used mainly in backend logics while submitting the data
+3.The name attribute of input field is coolecting the data the user enters in text-box and sends to the server
+if a user enters Varsha in the Captcha field , the value Varsha is saved in captcha as name="captcha" , captcha = "Varsha" 
+4.Url before submit is http://127.0.0.1:5500/HTML/Forms.html
+When submit button is clicked in the url we get as http://127.0.0.1:5500/HTML/Forms.html?captcha=VarSHa1 due name attribute in input field
+5.required attribute in input field makes sure that the captcha field is filled before submtting the form
+it makes sure the field is mandortary
+6.A title attribute in the input field is used to display the message to user when they over on the text-box
+    </pre>
+    <form>
+        <label for = "CAPTCHA">Captcha:</label>
+        <input type="text" id="CAPTCHA" name="captcha" placeholder="Please enter capcha" required title="Enter a captcha displayed">
+
+        <pre>Button using button tag
+&ltbutton type="submit"&gt Submit &lt/button&gt
+        </pre>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <br><br><br>
+        <pre>Button using input tag
+&ltinput type="submit"&gt
+        </pre>
+        <input type="submit">
+        <input type="reset">
+    </form>
+    <br>
+<p>---------------------------------------------------------------------------------------------------------------------------------------------- </p>
+    
+    <p>The basic form is </p>
+        <form>
+        <label for = "CAPTCHA">Captcha:</label>
+        <input type="text" id="CAPTCHA" name="captcha" placeholder="Please enter capcha"> <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button><br><br>
+        
+        <input type="submit">
+        <input type="reset">
+    </form>
+
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+    <pre>
+        &ltform&gt
+            &ltlabel for = "CAPTCHA" &gt Captcha: &lt/label&gt
+            &ltinput type="text" id="CAPTCHA" name="captcha" placeholder="Please enter capcha" &gt &ltb&gt&ltbr&gt
+
+            &lt button type="submit" &gt Submit &lt/button&gt
+            &ltbutton type="reset"&gt Reset &lt/button&gt &ltbr&gt &ltbr&gt
+        
+            &ltinput type="submit"&gt
+            &ltinput type="reset"&gt
+        &lt/form&gt
+    </pre>
+    <hr>
+
+    <h3>Form with different input type</h3>
+    <form>
+        <label for="insitute">Insitute Name: </label>
+        <input type="text" id="insitute" name="Insitute" placeholder="Enter you insitute name" value="KodNest"> 
+        <br><br>
+        <label for="name">Name *: </label>
+        <input type="text" id="name" name="Name" placeholder="Enter you name" required autocomplete="off"> 
+        <br><br>
+        <label for="age">Age: </label>
+        <input type="number" id="age" name="Age" min="5" max="40">
+        <br><br>
+        <label for="mail">Email: </label>
+        <input type="email" id="mail" name="email" placeholder="example@gmail.com">
+        <br><br>
+        <label for="password">Password: </label>
+        <input type="password" id="password" name="Password" placeholder="Enter you password" title="Atleast 6 characters long"> 
+        <br><br>
+        <label for="date">Date of birth(Date): </label>
+        <input type="date" id="date" name="dob" >
+        <br><br>
+        <label for="time">Time of Birth: </label>
+        <input type="time" id="time" name="tob" >
+        <br><br>
+        <label for="datetime">Datetime: </label>
+        <input type="datetime" id="datetime" name="dt" >
+        <br><br>
+        <label for="Datetime-local">Datetime-local: </label>
+        <input type="datetime-local" id="Datetime-local" name="dt-l" >
+        <br><br>
+        <label for="urls">URL of your institute: </label>
+        <input type="url" id="urls" name="url" >
+        <br><br>
+        <p>Chose a technologies u like : </p>
+        <label>
+            <input type="checkbox" name="option1" value="HTML" checked>HTML<br><br>
+        </label>
+        <label>
+            <input type="checkbox" name="option2" value="CSS" required>CSS<br><br>
+        </label>
+        <label>
+            <input type="checkbox" name="option3" value="JS" required>JS<br><br>
+        </label>
+
+        <p>Chose your gender : </p>
+        <label>
+            <input type="radio" name="gender" value="Male">Male<br><br>
+        </label>
+        <label>
+            <input type="radio" name="gender" value="Female">Female<br><br>
+        </label>
+        <label>
+            <input type="radio" name="option1" value="Trans">Trans<br><br>
+        </label>
+        <label>
+            <input type="radio" name="gender" value="Others">Others<br><br>
+        </label>
+        <label for="File">Upload your resume: </label>
+        <input type="file" id="File" name="fileuploaded"> <br><br>
+        <label for="Files">Upload your document: </label>
+        <input type="file" id="Files" name="fileuploadedd" accept=".pdf, .jpeg, .png"> <br><br>
+        <p>Rank your understanding in each Tech</p>
+        <label for="html">HTML(10)</label>
+        <input type="range" id="html" name="HTML" min="0" max="10" value="5"><br><br>
+        <button type="submit" value="Submit">Submit</button>
+        <button type="reset" value="Reset">Reset</button>
+        <br><br>
+    </form>
+
+    <pre>1.input type="text" --> accepts alphabets , numbers , special characters
+2.input type="password" --> is used for password field so the password is masked
+3.input type="email" --> the email type will automatically does basic email validation(1-step of verfication is done) on that field
+4.input type="number" --> accepts only number input
+5.input type="date" --> provides a calander ui , so we can select a date from that
+in date we have 3 types of inputs date , datetime , datetime - local
+datetime -> we dont get anything , user should only enter 
+datetime - local -> datetime-local we get callender and HH:MM ui both
+6.input type="time" --> provides a HH:MM and pm/am so user can select from that
+7.input type="url" --> allows user to enter a url
+8.input type="checkbox" --> allows selecting multiple options
+                            by default if we need a attribute to be checked we can use checked attribute
+                            to make the check box mandatory we use required attribute
+9.input type="radio" -->by default allows select only 1 options from group of options
+                        the name attribute of all the fields of set of radio buttons should be same 
+10.input type="file" --> Will allow user to Upload a File
+                        if the field should only allow certain type of files it should be mentioned using accept attribute
+11.input type="range" --> Provides a slider , value attribute set a slider possition at specified point like default value 
+
+                        -- attributes:
+1 min --> min is used to specify the minimum value a field can accept
+2 max --> max is used to specify the maximum value a field can accept
+3 value --> to give anything directly we will pass throught values like its a default value
+4 autocomplete  --> a. to stop the suggestion on the field we use 
+                    b. this will take two values off and on , off means the suggestion will be stoped
+                    c. by default is on 
+                    d. to make sure ever field of form the suggestions should be stopped , we should give auto complete = off in form tag 
+    </pre>
+
+    <p>attribute - 4 , point d</p>
+    <form autocomplete="off">
+        <label for="insitute">Insitute Name: </label>
+        <input type="text" id="insitute" name="Insitute" placeholder="Enter you insitute name" value="KodNest"> 
+        <br><br>
+        <label for="name">Name: </label>
+        <input type="text" id="name" name="Name" placeholder="Enter you name" required> 
+        <br><br>
+        <label for="mail">Email: </label>
+        <input type="email" id="mail" name="email" placeholder="example@gmail.com">
+    </form>
+
+    <br>
+    <hr>
+    <br>
+
+
+    <form>
+        <fieldset>
+            <legend>Personal Details</legend>
+            <label for="id">ID: </label>
+            <input type="text" id="id" name="Id" placeholder="Enter your id"> <br><br>
+            <label for="name">Name: </label>
+            <input type="text" id="name" name="Name" placeholder="Enter your name">
+        </fieldset> <br><br>
+
+        <label for="courses">Select the course you have cmpleted</label>
+        <select id="courses" name="Course">
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="Java Script">Java Script</option>
+            <option value="Java">Java</option>
+            <option value="SQL(MySQL , Oracle)">SQL(MySQL , Oracle)</option>
+        </select> <br><br>
+    
+        <label for="comment">Comment: </label>
+        <textarea id="comment" name="comments" rows="4" cols="32" placeholder="Please leave a comment"></textarea>
+    </form>
+
+    <pre>
+select --> used to create a drop down list which allow user to select one or multiple option from set of predefined choices 
+textarea --> to create a larger input fields
+fieldset --> used to group similar elements
+legend --> provides a caption for the grouped fields
+    </pre>
+</body>
+</html>

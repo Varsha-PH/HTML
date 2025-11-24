@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-FormValidation</title>
+    <style>
+        .name-error ,
+        .email-error ,
+        .password-error {
+            color: red;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Form Validation in JS</h1>
+
+    <form>
+        <label for="name">User-Name: </label>
+        <input type="text" id="name" name="username">
+        <p class="name-error"></p>
+
+        <label for="mailId">Mail-ID: </label>
+        <input type="mail" id="mailId" name="mailID">
+        <p class="mail-error"></p>
+
+        <label for="password">Password: </label>
+        <input type="password" id="password" name="password">
+        <p class="password-error"></p>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+
+    <script src="/js/jsFormValidation.js" type="text/javascript"></script>
+</body>
+</html>
+
+<pre>
+<hr>
+Form Validation :- Form Validation is a process of checking data entered in the form are correct , complete , and meets the requirements before sumbitting
+    the form to the server
+
+In JS Regex is enclosed in  // and its stored in a variable
+    (In HTML its enclosed in "" and its stored in pattern attribute)
+</pre>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tranformations</title>
+    <link rel="stylesheet" href="../css/cssTansform.css">
+</head>
+<body>
+    <h1>CSS - Transformations</h1>
+    <br><br><br>
+    <div></div> 
+    <br><br><br>
+    <pre>
+Tanslate move the objects :- x moves left to right , y move up to down
+                            -x moves right to left, -y move down to up
+    transform: translate(100px);  moves to right
+    transform: translate(-100px); moves to left
+    transform: translate(0, 100px); moves to down
+    transform: translate(0, -100px); moves to up
+    transform: translate(100px,100px); moves 100px to right and 100px down
+    transform: translate(50%); here 50% is consider with repective to element not browser
+
+scale - scale will resize the element for bigger or smaller size(zoom-in or zoom-out)
+        scale(x, y) consider x will by used for width and y for height
+        transform: scale(1.5);  this will make the object 1.5 times bigger in width than original
+        transform: scale(2, 5); this increase the object width 2 times and object height 5 times 
+
+rotate - this will rotate the object in clockwise or counterclockwise
+        rotate(x) will rotate clock wise and rotate(-x) will rotate counterclock wise
+        transform: rotate(30deg); -> will rotate object 30deg clockwise
+        transform: rotate(40deg); -> will rotate object 40deg counterclockwise
+
+skew - slants the element 
+    skew(x,y) -> this will tilt the element x degree horizontally and y degree vertically
+
+tranform-orgin- specify the start for tranformation
+        by defult it will tranform from center
+        transform-origin: top left ;
+    transform: rotate(30deg); this will make sure the element ill rotate 45deg clock wise from top left corner 
+
+multi properties can't be given at same time
+    </pre>
+</body>
+</html>

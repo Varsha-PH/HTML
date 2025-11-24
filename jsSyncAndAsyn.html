@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS - Synchronous and Asynchronous Programming</title>
+</head>
+<body>
+    <h1>Synchronous and Asynchronous Programming in JS</h1>
+    <p>Output in console</p>
+
+    <script src="/js/jsSyncAndAsync.js" type="text/javascript"></script>
+</body>
+</html>
+
+<hr>
+<pre>Synchronous and Asynchronous Programming
+Synchronous - executing statements one after the other
+
+setTimeout() -> is a javascript method which accepts two parameters arrow functions and time in milliseconds
+setTimeout(() =>{console.log("Open BMS");}, 10000);
+
+asynchronous can be made synchronous using a callback function by creating a 
+event loop nesting one function inside a another function
+(Event loop and callback - same explanation)
+
+difference between setTimeout and setInterval is   
+    setTimeout function - : This function executes the provided function only once after the specified delay
+    setInterval function - This function repeatedly executes the provided function at regular intervals,
+
+    setTimeout(() => {
+        console.log("first");
+    }, 1000);
+    This code will run the function inside of it once after waiting for 1000 milliseconds (1 second). The timer is then finished and will not execute again. 
+
+    setInterval(() => {
+        console.log("first");
+    }, 1000);
+    This code will run the function inside of it repeatedly every 1000 milliseconds (1 second). The repeated execution will continue indefinitely until you explicitly stop it with the clearInterval() method. 
+</pre>

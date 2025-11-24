@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-Exception</title>
+</head>
+<body>
+    <h1>Exception in JS</h1>
+    <h>Output in console</h>
+
+    <script src="/js/jsException.js" type="text/javascript"></script>
+</body>
+</html>
+
+<pre>
+Exception :- An unexpected event occured during program execution is called Exception
+Handling this Exception id called Exception Handling
+Exception can be handled using 
+    UDEH
+    1) try catch
+    2) throw keyword
+    3) finally - this will not control execption but executes code even if Exception raise or even if exception not rasies
+
+When a exception rasies a Exception Object (EO) is created , this EO check for two things
+    User defined execption handeler (UDEH) and Default Exception handeler (DEH)
+    if UDEH is not defined the EO gives it to DEH and shows the error 
+    if UDEH is defined it goes EO gives it to UDEH
+
+try block is always given to the error code ( the statement which throws error)
+one try block can hve multiple catch blocks , multiple catch blocks cant have multiple try blocks
+finally should always be written with try and catch
+
+throw is used to give coustome error message
+</pre>

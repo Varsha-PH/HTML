@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframes</title>
+</head>
+<body>
+    <H2 style="text-align: center;">Welcome to my Website</H2>
+    <pre>
+1.In iframe frameborder defines if the frame will have border or no , frame border can take two values 0 and 1 by default its value is 1 , 0 means there will 
+be no frameborder and 1 means the frame will have border
+2.and scrolling defines wheather inside frame the content is scrollable or no , it takes two values yes and no by default its value is yes , yes means the 
+content inside frame is scrollable and no means content inside frame is not scroable
+3.iframe is inline
+4.using src we can provide a link 
+using srcdoc we can actually write html document/html content / html tags
+    </pre>
+    <iframe src="https://www.kodnest.com/" width="500px" height="200px" frameborder="0" scrolling="no" name="f1"></iframe>
+    <iframe src="https://www.kodnest.com/" width="500px" height="200px" frameborder="1" scrolling="yes" name="f2" ></iframe>
+    
+    <iframe srcdoc='<h1>Hello Everyone</h1>
+                    <a href="https://www.kodnest.com/" target="f3">Click here to visit Kodnest in same frame</a>
+                    <p>Thank You</p>'
+        width="500px" height="200px" frameborder="0" scrolling="no" name="f3" target="">
+    </iframe>
+    <iframe srcdoc='<h1>Hello Everyone</h1>
+                    <a href="https://www.kodnest.com/" target="_blank">Click here to visit Kodnest in new tab</a>
+                    <p>Thank You</p>'
+        width="500px" height="200px" frameborder="0" scrolling="no" name="f4" target="">
+    </iframe><br> <br>
+    <iframe srcdoc='<h1>Hello Everyone</h1>
+                    <a href="https://www.kodnest.com/" target="f6">Click here to visit Kodnest in next frame</a>
+                    <p>Thank You</p>'
+        width="300px" height="200px" name="f5">
+    </iframe>
+    <iframe srcdoc='<h1>See Here</h1>'
+        width="300px" height="200px" name="f6">
+    </iframe>
+</body>
+</html>

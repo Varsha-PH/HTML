@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-Functions</title>
+</head>
+<body>
+<h1>Functions in JS</h1>
+<a href="https://app.kodnest.in/my-learning/class/20cb0ef0-a4aa-4be1-9c70-d946971eb1bb/module/c626cd71-5b59-4c1f-a886-6c2d665ee0e3/topic/4ed84318-6df4-4208-a538-eaebde09e269/sub-topic/bf3bb85e-7ea0-4882-950e-2935978c5f74/layout/1/content" target="_blank">
+<img src = "media/jsmemoryallocation.jpg" alt="understanding memory allocation of javascript code" width="800px" height="600px">
+</a>
+<p>Click on the image to refer to the class</p>
+
+<script src="../js/jsFunctions.js" type="text/JavaScript"></script>
+</body>
+</html>
+
+<pre>
+Functions :-
+let d = 2;
+let e = 4;
+
+Functions are of 4 types
+1. function without parameters and without return type
+    function declaration -  to add two numbers
+    function add() {
+        let a = 10;
+        let b = 20;
+        let c = a + b;
+        document.writeln(c);
+    }
+    function call - every functions executes only when its called
+    add();
+
+document.writeln("&ltbr&gt");
+
+2. function without parameters and with return type
+    function add1() {
+        let a = 10;
+        let b = 20;
+        let c = a + b;
+        return c;
+    }
+    document.writeln(add1());
+
+document.writeln("&ltbr&gt");
+
+3. function with parameters and without return type
+    function add2(f,g) {
+        let c = d + e;
+        document.writeln(c);
+    }
+    add2(d,e);
+
+document.writeln("&ltbr&gt");
+
+4. function with parameters and with return type
+    function add3(d,e) {
+        let c = d + e;
+        return c;
+    }
+    document.writeln(add3(d,e));
+
+Function overloading is not allowed in javascript , but the last function will get the output other function will have output as NaN(Not a number)
+
+
+Fuctions can be declared in 3 different ways
+1. Function Delcaration
+    syntax -
+        function functionName(parameter) {
+            logic ..
+        }
+    function square (num) {
+        let square = num * num;
+        document.writeln(square);
+    }
+    square(2);
+
+document.writeln("&ltbr&gt");
+
+2. Function Expression
+    synatax - 
+        const variablName = function (parameter) {
+            logic .....
+        };
+    const square1 = function (num1) {
+        let square1 = num1 * num1;
+        document.writeln(square1);  
+    }
+    square1(3);
+
+document.writeln("&ltbr&gt");
+
+3. Arrow Functions
+    syntax -
+        const functionName = (paremeters) => {
+            logic .. 
+        };
+    const square2 = num => num * num;
+    document.writeln(square2(4));
+
+Function Declaration is hosited , Function expression and Arrow functions are not hoisted
+</pre>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Layouts</title>
+    <link rel="stylesheet" href="../css/cssLayout.css">
+</head>
+<body>
+    <div>
+    <h1 >CSS-Layout</h1>
+
+    <br>
+
+    <div>
+    <div class="box-model-img"> 
+    <h2>Box-Model</h2> <br>
+    <a href="https://app.kodnest.in/my-learning/class/20cb0ef0-a4aa-4be1-9c70-d946971eb1bb/module/43ee81d5-aca3-469d-b7d1-7564db46526b/topic/127b1195-e8b1-4ced-a229-f1614eb497cd/sub-topic/b1b25d03-bef1-40c6-ab1f-38b637bbd09b/layout/2/content" target="_blank">
+    <img src="media/boxmodel.jpg" alt="boxmodel" width="800" height="400">
+    </a>
+    <p class="text-hover">Click on the image</p>
+    <p>Hover on image</p>
+    </div>
+
+    <div class="box-model">
+        KODNEST<br>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quo hic repudiandae minima aliquid id molestiae repellendus
+            aspernatur officiis officia fugit expedita temporibus culpa eligendi alias beatae esse cupiditate, modi maxime.
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestias rerum ut eligendi est aliquid debitis repudiandae fuga vel. 
+            Eaque repellat expedita amet doloribus maxime, dolor maiores consequatur doloremque perspiciatis reprehenderit.
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deleniti sed praesentium blanditiis voluptas iusto eius ratione aut 
+            in enim facere a officia, nisi, et recusandae impedit? Ipsum repudiandae consequuntur facere?
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quos, doloribus deserunt voluptatum optio ex natus asperiores 
+            aboriosam possimus aliquid non architecto illo dolore aut cum cupiditate velit eos. Sequi, commodi?
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur alias quam minima vitae est debitis suscipit voluptatum 
+            totam tempore dolorem provident aut, amet a unde cumque delectus, itaque adipisci soluta?
+    </div>
+    <pre>
+In box model - there are four important coponents:- content , padding , border , margin (extra- outline)
+        margin:- by default every html element will have a margin
+        padding:- space between content and actual div
+                padding: 100px; this 100px pading is applied on all the fou sides
+                padding: 100px 30px; this 100px is applied on top and bottom sides , 30px padding is applied on left and right sides
+                padding: 100px 30px 60px; top-100px , left and right- 30px , bottom- 60px
+                padding: 100px 30px 60px 10px; clock-wise direction , 100px-top , 30px-right , 60px-bottom , 10px-left
+                padding-left: 50px; can also be specified indivualy
+        border:-like this it can be given separately
+                border-width: 4px;
+                border-style: solid;
+                border-color: red; 
+                or it can be given together like this too --- border: 10px dotted yellow;
+
+        margin:- space between border and browser window 
+                Same like padding ,  margin also consider values
+                It can also be specified all at once ---- margin: 50px 10px 100px 80px;
+                or seperately --- margin-top: 30px;
+                
+        outline:- gives outline for the whole box-model , it accepts values same like border
+                outline: 10px solid yellow;
+
+overflow:-When there is a contain overflow we can use scroll bar - to install this scroll button we have a propertly called "OVERFLOW" , 
+        by default overflow value is visible
+        it can have values like hidden , visible , auto , scroll
+    </pre>
+
+    <div>
+    <h3>Box sizing property</h3>
+    <div id="normal">
+        KodNest - Default
+    </div>
+    <br>
+    <div id="borderdiv">
+        KodNest - Border box
+    </div>
+    <br>
+    <div id="contentdiv">
+        KodNest - Content box
+    </div>
+
+    <pre >
+when width and height of an element should be same even when padding and border is given we have to make use of box-sizing : border-box 
+if width and height should change when padding and border are given make use of box-sizing: content-box; 
+default value of box-sizing is content-box
+only padding and border is effecting the box size ,  margin will jot affect it(does box-sizing effect the margin? - No)
+    </pre>
+    </div>
+    </div>
+
+    <hr>
+
+    <br>
+
+    <div>
+    <div class="flex-box-img">
+        <h2>Flex-box</h2>
+        <a href="https://app.kodnest.in/my-learning/class/20cb0ef0-a4aa-4be1-9c70-d946971eb1bb/module/43ee81d5-aca3-469d-b7d1-7564db46526b/topic/127b1195-e8b1-4ced-a229-f1614eb497cd/sub-topic/94cf5d01-0067-4bf5-b840-91316d5cd8d8/layout/2/content" target="_blank">
+        <img src="media/flexbox.jpg" alt="boxmodel" width="800" height="400" class="image">
+        </a>
+        <p class="text-hover">Click on the image</p>
+        <p>Hover on image</p>
+    </div> <br>
+        <h3>CSS Flexbox- parent properties</h3> 
+    <div class="parent-container">
+        <div>Div 1</div>
+        <div>Div 2</div>
+        <div>Div 3</div>
+        <div>Div 4</div>
+        <div>Div 5</div>
+        <div>Div 6</div>
+        <div>Div 7</div>
+        <div>Div 8</div>
+        <div>Div 9</div>
+        <div>Div 10</div>
+        <div>Div 11</div>
+        <div>Div 12</div>
+        <div>Div 13</div>
+        <div>Div 14</div>
+        <div>Div 15</div>
+        <div>Div 16</div>
+        <div>Div 17</div>
+        <div>Div 18</div>
+        <div>Div 19</div>
+        <div>Div 20</div>
+    </div>
+
+    <br>
+        
+    <pre>
+Flex box is a flexable Layout , it used to arrange in proper format
+    its parent properties are as follow 
+display :- If the conainer should have flex properties we use display: flex; this allows container to be flexiable it can take two values inline-flex and block , 
+    the default value is inline-flex
+
+flex-direction :- defines the direction of flex , it can take row , row-reverse , column and column reverse values
+    the default value is row
+
+justify-content :- it is to align the content inside the flex box horizontally , 
+    it takes up values like flex-start , flex-end , center , spce-between , spcae-around , space-evenly
+
+align-items :- this is used to align the items inside the flexbox vertically , 
+    it takes up values like stretch , flex-start , flex-end , center , baseline
+
+align-content :- this is used to align the rows when flex-wrap property is used , 
+    it takes up values like flex-start , flex-end , center , space-between , space-around and stretch
+
+flex-wrap :- it defines wheather the flex items should wrap to the next line if the items does not fit
+    it takes up values like wrap , no-wrap , wrap-reverse
+    default is no-wrap
+
+gap :- gives the gap between the flex-elements
+    </pre>
+
+    <br>
+
+    <h3>CSS Flexbox- Child properties</h3>
+    <!-- parent item -->
+    <div class="parent-container1">
+        <!-- child item-->
+        <div id="div1">Div 1</div>
+        <div id="div2">Div 2</div>
+        <div id="div3">Div 3</div>
+        <div id="div4">Div 4</div>
+    </div>
+
+    <pre> CSS child properties are :- flex-grow , flex-shrink , flex-basis , align-self , order and gap
+
+flex-grow:-  it increses the size of the flex-item by the number of times mentioned when space is available
+    default value is 0 meaning it does not grow
+
+flex-shrink:- it decreases the size of the flex-item  by the number of times mentioned when space is not available
+    default value is 1 , meaning it will shrink automatically by 1 time when space is less
+
+flex-basis:-  to give the intial size of the flex-items , this can take two typws of values that is in px(fixed) or auto
+    auto value takes only the required space by the content
+
+align-self:- to aline indivual flex item inside flex box we use align-self
+    it accepts values like flex-start , flex-end , center , baseline , stretch , auto
+
+order:- it is used to re-arrange the order of the div
+    items with lower order value will apear first
+
+gap:- is used to give gap
+
+
+    </pre>
+
+    </div>
+
+    <br>
+
+    <hr>
+
+    <br>
+
+    <div>
+        <h2>Grids</h2> <br>
+
+        <div class="grids">
+            <div class="Item">Item-1</div>
+            <div class="Item">Item-2</div>
+            <div class="Item">Item-3</div>
+            <div class="Item">Item-4</div>
+            <div class="Item">Item-5</div>
+            <div class="Item">Item-6</div>
+            <div class="Item">Item-7</div>
+            <div class="Item">Item-8</div>
+            <div class="Item">Item-9</div>
+            <div class="Item">Item-10</div>
+        </div>
+    
+        <pre>
+To create layout we use grids , to arrange items inside the layout we use flex
+grid-template-columns - tells how many columns we need to have in grid
+    grid-template-columns: 200px 500px; --> this will create two column in the grid of 200p and 500px , using px it will be fixed
+    in order to make responsive we can use 1fr , 1fr means 1 fraction
+    grid-template-columns: 1fr 2fr 1fr; 1st column 1 fraction , 2nd column 2 fraction and 3rd column 1 fraction of space
+    grid-template-columns: 1fr 2fr 100px auto; here cuto only takes the size of the content how much ever it needs
+gap: 40px; -> this gives gap between the elements inside the grid
+    row-gap: 10px; this gives 40p gap between the rows
+    column-gap: 30px; this gives 40p gap between the columns
+    gap: 20px 10px; here first value gives the gap between the elements rows and second value gives the gap between the elements columns
+        </pre>
+
+        <div class="merge-grids">
+            <div class="Item item1">Heading</div>
+            <div class="Item item2">nav bar element 1</div>
+            <div class="Item item3">nav bar element 2</div>
+            <div class="Item item4">nav bar element 3</div>
+            <div class="Item item5">Main</div>
+            <div class="Item item6">aside</div>
+            <div class="Item item7">Footer</div>
+        </div>
+        <img src="media/grid-merge.jpg" alt= "row line and column line" width="600px" height="400px">
+        <pre>consider the rows and columns like this while merging grids
+we are applying the merge on the first item so use 
+grid-column-start: 1;
+grid-column-end: 3; (or) grid-column: 1 / 3 ;-> this will start from 1st column and goes thill 3rd column and merge it
+        </pre>
+    </div>
+</body>
+</html>

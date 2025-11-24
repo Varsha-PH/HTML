@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+</head>
+<body>
+    <p>Basic Table </p>
+    <!-- by default when we creat a table there will be no border created , if border is needed we use border attribute it can take two values 0 and 1 by deafult its 0 , if 1 there will be a border -->
+    <table>
+        <!-- row1 -->
+        <tr>
+            <!-- row 1 coloumn 1  --><th>Header 1-1</th>
+            <!-- row 1 coloumn 2  --><th>Header 1-2</th>
+            <!-- row 1 coloumn 3  --><th>Header 1-3</th>
+        </tr>
+
+        <!-- row 2 -->
+        <tr> 
+            <!-- row 2 coloumn 1  --><td>Data 2-1</td>
+            <!-- row 2 coloumn 2  --><td>Data 2-2</td>
+            <!-- row 2 coloumn 3  --><td>Data 2-3</td>
+            <!-- row 2 coloumn 4  --><td>Data 2-4</td>
+        </tr>
+
+        <!-- row 3 -->
+        <tr> 
+            <!-- row 3 coloumn 1  --><td>Data 3-1</td>
+            <!-- row 3 coloumn 2  --><td>Data 3-2</td>
+            <!-- row 3 coloumn 3  --><td>Data 3-3</td>
+        </tr>
+    </table>
+
+    <p>Table with borders</p>
+    <center>
+    <table border="1">
+        <!-- row1 -->
+        <tr>
+            <!-- row 1 coloumn 1  --><th>Header 1-1</th>
+            <!-- row 1 coloumn 2  --><th>Header 1-2</th>
+            <!-- row 1 coloumn 3  --><th>Header 1-3</th>
+        </tr>
+
+        <!-- row 2 -->
+        <tr> 
+            <!-- row 2 coloumn 1  --><td>Data 2-1</td>
+            <!-- row 2 coloumn 2  --><td>Data 2-2</td>
+            <!-- row 2 coloumn 3  --><td>Data 2-3</td>
+            <!-- row 2 coloumn 4  --><td>Data 2-4</td>
+        </tr>
+
+        <!-- row 3 -->
+        <tr> 
+            <!-- row 3 coloumn 1  --><td>Data 3-1</td>
+            <!-- row 3 coloumn 2  --><td>Data 3-2</td>
+            <!-- row 3 coloumn 3  --><td>Data 3-3</td>
+        </tr>
+    </table>
+    </center>
+
+    <p>Understanding table rowspan and colspan</p>
+    <a href="https://app.kodnest.in/my-learning/class/20cb0ef0-a4aa-4be1-9c70-d946971eb1bb/module/31ae58a2-dfe8-4662-aa86-1118973dcd17/topic/071fb39d-cbdc-49d8-98c6-2a7cf37d44ca/sub-topic/948843bf-f6e1-4510-8861-da9464207f6a/layout/1/content" target="_blank">Refer this</a> <br> <br>
+    <table border="1">
+        <tr>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+
+        <tr> 
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+
+        <tr> 
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+
+        <tr> 
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+    </table> 
+    <br>
+    <table border="1">
+        <tr>
+            <td colspan="4">1</td>
+        </tr>
+
+        <tr> 
+            <td  rowspan="2">1</td>
+            <td>2</td>
+            <td>3</td>
+            <td rowspan="2">4</td>
+        </tr>
+
+        <tr rowspan="2"> 
+            <td>2</td>
+            <td>3</td>
+        </tr>
+
+        <tr> 
+            <td colspan="4">1</td>
+        </tr>
+    </table>
+</body>
+</html>

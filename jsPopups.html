@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js- Popup's</title>
+</head>
+<body>
+    <h1>Pop-Ups in JS</h1>
+
+    <script src="/js/jsPopups.js" type="text/JavaScript"></script>
+</body>
+</html>
+
+<pre> There are main 3 Types of pop ups in JS 
+1. The alert() Method: A Simple Message Box
+alert() is the simplest popup method in JavaScript. 
+    It displays a message box with a string you pass as an argument. 
+    The message is shown to the user, and the popup has only one button: "OK". 
+    The user has to click "OK" before they can continue interacting with the webpage.
+
+Syntax:- alert(message);
+    message: The text (or content) you want to show the user in the popup.
+    It can be a string, number, or any value that can be converted into a string.
+
+Example:- alert("Welcome to the website!");
+    This will show a popup with the message: "Welcome to the website!" and an "OK" button.
+
+Key Points: Blocking: alert() is a blocking method. 
+    This means that the code execution pauses until the user clicks the "OK" button on the alert box.
+    No Input: You cannot get any input from the user through alert(). It’s only used for displaying information.
+
+Simple Use Cases: Displaying quick notifications, errors, or messages.
+    Debugging code by displaying variable values.
+
+When to use alert(): You want to display a simple, non-interactive message to the user.
+    You don’t need the user to take action (beyond acknowledging the message).
+
+
+2. The confirm() Method: A Yes/No (OK/Cancel) Popup
+confirm() is used to show a dialog with a Yes/No or OK/Cancel prompt. 
+    This allows you to ask the user for a confirmation. 
+    It returns a boolean value based on what the user clicks:
+        true if the user clicks OK (or Yes),
+        false if the user clicks Cancel (or No).
+
+Syntax: let userResponse = confirm(message);
+    message: The string you want to display in the confirmation dialog.
+
+Example:
+    let isConfirmed = confirm("Do you want to delete this file?");
+    if (isConfirmed) {
+        alert("File deleted.");
+    } else {
+        alert("File not deleted.");
+    }
+
+Key Points: Returns a Boolean: confirm() returns true (OK) or false (Cancel), which is useful for decision-making in your code.
+    Blocking: Like alert(), confirm() is blocking. The user must click a button before any further code is executed.
+    Simple Decision Making: Useful for scenarios like "Are you sure you want to proceed?" or "Do you want to save this file?"
+
+When to use confirm(): When you need a yes/no response from the user.
+    For confirming critical actions, like deleting data or making irreversible changes.
+
+3. The prompt() Method: Collecting User Input
+prompt() is a more interactive method that allows you to collect input from the user. 
+    It shows a dialog with a message and a text input field, allowing the user to type something. 
+    The value the user enters is then returned by the prompt() method.
+        If the user clicks OK, the method returns the entered string.
+        If the user clicks Cancel, it returns null.
+
+Syntax: let userInput = prompt(message, defaultValue);
+    message: The string that appears in the prompt box, asking for input.
+    defaultValue (optional): The string that appears in the text input box by default. If omitted, the input box is empty.
+
+Example:
+let userName = prompt("What is your name?");
+alert("Hello, " + userName + "!");
+    If the user enters their name and clicks OK, the program will greet them with "Hello, [user's name]!".
+    If they click Cancel, userName will be null, and nothing will be shown.
+
+Key Points: Returns a String: The value returned by prompt() is always a string, even if the user enters numbers.
+    null if Cancelled: If the user clicks Cancel, it returns null.
+
+Blocking: Like alert() and confirm(), execution of code pauses until the user responds to the prompt.
+
+Input Validation: You can validate or process the input after receiving it (e.g., check if the input is a valid email or a number).
+
+When to use prompt(): When you need to gather input from the user.
+Useful for simple forms or surveys, like asking for the user’s name, age, email, etc.
+
+
+Additional Considerations
+Styling: The built-in popups (alert(), confirm(), prompt()) cannot be styled, as they are rendered by the browser. 
+    For a custom experience (with custom designs), you’ll need to create your own modal popups using HTML, CSS, and JavaScript.
+
+Modern Usage: Popups like alert(), confirm(), and prompt() are useful for simple cases, 
+but modern web applications often prefer custom modal dialogs because they allow for a richer and more flexible user interface.
+</pre>

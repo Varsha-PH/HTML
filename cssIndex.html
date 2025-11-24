@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Basics</title>
+
+
+    <!-- Internal CSS using a style tag -->
+    <style>
+        h3 {
+            color:rgb(49, 49, 241);
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        p {
+            color:rgb(194, 11, 166);
+            background-color: rgb(135, 221, 247);
+        }
+
+        h4 {
+            color:rgb(215, 225, 26);
+            background-color: rgb(8, 55, 69);
+        }
+    </style>
+
+    <!-- External CSS is linked using a link tag -->
+    <link href="../css/styles.css" rel="stylesheet">
+
+</head>
+<body>
+    <!-- Inline CSS:- Using a style attribute -->
+    <h1 style="color:red; background-color:yellowgreen; text-align: center;">Learning basics of CSS</h1>
+    <h6>The CSS version used is CSS 3 and HTML used is HTML 5</h6>
+    <h2>There are three ways to combine CSS with HTML -> Inline , Internal and External</h2>
+    <h3>Inline is done using a style attribute , Internal is done using a style tag inside a head tag and External is done by creating a seperate file with extension .css and linking it to HTML file using a link tag in head section</h3>
+    
+    <hr>
+    
+    <p style="color:blue; background-color: rgb(240, 153, 224);">To check the priority of Inline , Internal and External lets use this </p>
+    <p>To check Between Inline and Internal and Between Inline and External</p>
+    <p>To check Between Inline and External and Between Inline and Internal</p>
+    <h4>To check Between Internal and External</h4>
+    <hr>
+    <img src="/HTML/media/cssAnatomy.jpg" alt="CSS Anatomy" width="800" height="400">
+    <pre>
+Between Inline and Internal , Inline has higher priority  
+Between Inline and External , Inline has higher priority  
+Between Internal and External , depends on which ever is near to the HTML tag
+    </pre>
+</body>
+</html>

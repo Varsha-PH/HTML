@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS - Event</title>
+
+    <style>
+        #box {
+            width: 100px;
+            height: 100px;
+            background-color: aqua;
+            border: 6px solid blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Events</h1>
+
+    <h3>Mouse events</h3>
+    <div id="box"></div>
+    <p id="message">Mouse Event</p>
+
+    <h3>Keyboard events</h3>
+    <input type = "text" id="input"></input>
+    <p id = "keyevent">Keyboard Event</p>
+    <p>Check output in console for keyboard events</p>
+
+    <h3>Form and Input Events</h3>
+    <form id="myForm">
+    <label for="myInput"> Enter your name : </label>
+    <input type="text" id="myInput" name = "username" placeholder="type something ..."> <br><br>
+    <button type="submit">Submit</button>
+    </form>
+    <p id="formEvent"> Form Event</p>
+
+    <h3>Window and Document events</h3>
+    <p>Check the output by resizing , scrolling and refresing . The out can be checked  check at console</p>
+    <script src="../JS/jsDomEvent.js" type="text/javascript"></script>
+</body>
+</html>
+
+<hr>
+
+<pre>
+Event :- Event is generally action performed on webpage
+    ex - mouse click  , key down
+
+All events are performed on window , the method used is addEventListener() , it accepts the parameters called event and a arrow function
+    There are many types of events , but imp are 4
+    1)Mouse Events :- 
+        i) click - triggerd when element is clicked
+        ii) dblclick (double-click) - triggerd when element is double clicked
+        iii) mouseover (hover) - when mouse is on the element
+        iv) mouseout - when mouse is moved away from element
+        v) mousemove - when mouse is moved on element , if we need the co-ordinates (x-axis , y-axis)
+        box.addEventListener('mousemove', (event) => { - callback function receives an event object automatically
+                                                        event contains details about what happened
+        box.textContent = `X: ${event.offsetX} and Y " ${event.offsetY}`; -offset gives mouse position relative to the element itself not the whole page.
+                                                                        - offsetX give x coordinate and offsetY gives y coordinates
+        });
+
+    2) Keyboard 
+        i) keydown - when key is pressed , this will allow special keys
+        ii) keyup - when key is relesed
+        iii) keypress - when key is pressed
+
+        The difference between keydown and keypress :- 
+            keypress is only counted only one time (once its pressed and released its counted - pair)
+            but keyup and keydown is counted everytime (once for press and once for up)
+
+    3) Form Events
+        i) submit - when form is submited
+            document.querySelector('#myForm').addEventListener('submit', (event) => { , when the form event occured (submitted)
+            event.preventDefault(); - this will prevent the default behaviour that is reloading the page and input field becomes empty
+            alert('Form is sumbitted');
+        });
+
+        ii) change - when input-box value (text) changes
+            document.querySelector('#myInput').addEventListener('change', (event) => { - when the vent occurs(input field is changed)
+            event.preventDefault(); - it will prevent default behaviour
+            alert(`You changed input name to : ${event.target.value}`); - ${event.target.value} this will give the value entered by user , 
+                                                                            target is a event property and target.value is used to get the value 
+        });
+
+        iii) focus - when input field is focused , when the user click on input field
+        iv) blur - when input field is blurred, when the user click outside the  input field
+        v) input - to read the input the user is entered
+
+    event.preventDefault(); - Prevents from default behaviour
+    ${event.target.value} - will get the value
+    
+    
+    4) Window Events   
+        i) resize - when window size is zoomed-in or zoomed-out
+        ii) scroll - when the window is scrolled
+    
+    5) Document Event
+        i) DOMContentLoaded - when full content is loaded
+        
+</pre>
